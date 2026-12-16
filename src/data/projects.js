@@ -185,7 +185,7 @@ export const projects = [
     ],
     image: ImagePlanilha,
     imagePosition: "center",
-    icon: "lni-bar-chart",
+    icon: "lni-pie-chart-2",
     tags: ["Vue 3", "JavaScript", "Pinia", "Tailwind CSS", "Java 21", "Spring Boot", "Python", "FastAPI", "PostgreSQL", "Neon", "JWT", "Vercel", "Render",
     ],
   },
@@ -448,7 +448,7 @@ export const projects = [
     ],
     image: ImageEstudos,
     imagePosition: "center",
-    icon: "lni-shield-2-check",
+    icon: "lni-graduation-cap-1",
     tags: [
       "Vue 3",
     "JavaScript",
@@ -540,7 +540,7 @@ export const projects = [
     ],
     image: ImageClinica,
     imagePosition: "center",
-    icon: "lni-shield-2-check",
+    icon: "lni-stethoscope-1",
     tags: [
       "Vue 3",
     "JavaScript",
