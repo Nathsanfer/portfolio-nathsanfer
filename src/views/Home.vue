@@ -427,7 +427,7 @@ onBeforeUnmount(() => observer?.disconnect())
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: #4fbf8b;
+  background: var(--color-principal);
 }
 
 .status-dot::after {
@@ -874,7 +874,7 @@ onBeforeUnmount(() => observer?.disconnect())
 
 .btn-cta {
   background: #fff;
-  color: #2a2530;
+  color: #4a1830;
   border-color: #fff;
 }
 

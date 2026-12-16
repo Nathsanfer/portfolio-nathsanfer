@@ -169,8 +169,8 @@ onBeforeUnmount(() => window.clearTimeout(resetTimer))
 }
 
 .copy-btn.is-copied {
-  border-color: #4fbf8b;
-  color: #3aa675;
+  border-color: var(--color-principal);
+  color: var(--color-principal);
 }
 
 .copy-label {
@@ -312,7 +312,7 @@ onBeforeUnmount(() => window.clearTimeout(resetTimer))
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 50%;
-  background: #4fbf8b;
+  background: var(--color-principal);
 }
 
 @media (max-width: 720px) {
