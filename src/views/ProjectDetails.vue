@@ -79,7 +79,6 @@ onBeforeUnmount(() => {
         <img
           :src="project.image"
           :alt="`Imagem do projeto ${project.name}`"
-          :style="{ objectPosition: project.imagePosition }"
         />
         <span class="media-number" aria-hidden="true">{{ project.number }}</span>
         <div class="media-icon" aria-hidden="true">
@@ -315,6 +314,8 @@ onBeforeUnmount(() => {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  transform-origin: center;
   transition: transform 1.2s var(--ease-out);
 }
 
@@ -669,7 +670,7 @@ a.meta-card:hover strong .lni {
   margin-top: 2rem;
   overflow: hidden;
   border-radius: var(--radius-md);
-  background: #2a211a;
+  background: var(--color-cta-bg);
   box-shadow: var(--shadow-md);
 }
 
