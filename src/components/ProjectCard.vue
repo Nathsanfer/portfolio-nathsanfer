@@ -11,7 +11,6 @@ defineProps({
       <img
         :src="project.image"
         :alt="`Imagem do projeto ${project.name}`"
-        :style="{ objectPosition: project.imagePosition }"
         loading="lazy"
       />
       <span class="project-number">{{ project.number }}</span>
@@ -75,6 +74,8 @@ defineProps({
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  transform-origin: center;
   transition: transform 0.9s var(--ease-out);
 }
 
@@ -85,9 +86,9 @@ defineProps({
 .project-number {
   position: absolute;
   z-index: 1;
-  top: 0.9rem;
-  left: 1rem;
-  color: #fff;
+  top: 0.3rem;
+  left: 0.7rem;
+  color: #2d2d2d;
   font-family: var(--font-cursive);
   font-size: 1.35rem;
   font-style: italic;
